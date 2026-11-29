@@ -1,6 +1,6 @@
 cask "lazy-take-notes" do
-  version "0.5.1"
-  sha256 "8c07b14074d6b6e66f32906c9f4a0997c40196be54125d07f433b52c3dc23095"
+  version "0.6.0"
+  sha256 "f43ef03914e5b8b7db0ff53450d7b9dcda955dec571f230d0abfd8f45a1159fe"
 
   url "https://github.com/CJHwong/lazy-take-notes/releases/download/v#{version}/Lazy-Take-Notes-arm64-macos.zip"
   name "Lazy Take Notes"

@@ -19,3 +19,16 @@ jobs:
           ln -s "$PWD" "$tap"
           brew install cjhwong/tap/revu
           brew test cjhwong/tap/revu
+  homo:
+    # homo is macOS-only, so the Linux job above cannot install it.
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check homo
+        run: |
+          tap="$(brew --repository)/Library/Taps/cjhwong/homebrew-tap"
+          mkdir -p "$(dirname "$tap")"
+          ln -s "$PWD" "$tap"
+          brew install cjhwong/tap/homo
+          brew test cjhwong/tap/homo

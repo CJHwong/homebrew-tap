@@ -7,12 +7,12 @@ class Homo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/CJHwong/rs-homo/releases/download/v0.5.0/homo-macos-arm64"
-      sha256 "a2d2507ade2d5cfeb50f5e0e5bf648ec8bed5b5ff271916e81a3769c270f494e"
+      url "https://github.com/CJHwong/rs-homo/releases/download/v0.5.1/homo-macos-arm64"
+      sha256 "bc7103536026134d49ac9f4943339561fa41f7617b7b0204b56d1cb199d54c12"
     end
     on_intel do
-      url "https://github.com/CJHwong/rs-homo/releases/download/v0.5.0/homo-macos-amd64"
-      sha256 "5e5fbb5f5f1becc3d62d9d40e14678a5df4bf488fba3c24c5386e35d6b27d4f1"
+      url "https://github.com/CJHwong/rs-homo/releases/download/v0.5.1/homo-macos-amd64"
+      sha256 "bc3f7b3d74f6007a0d9c9d45ebf784bfe8540ab9c1873dd29e7b14780686ade3"
     end
   end
 

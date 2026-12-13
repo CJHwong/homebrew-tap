@@ -1,0 +1,33 @@
+cask "remote-come-troll" do
+  version "0.1.0"
+  sha256 "1446ac216293603fdc9b27ed252f25493b5d014be7a59a39b5e6835386b773de"
+
+  url "https://github.com/CJHwong/remote-come-troll/releases/download/v#{version}/remote-come-troll-#{version}-macos-universal.dmg"
+  name "Remote Come Troll"
+  desc "See which Claude Code and Codex sessions need you across machines"
+  homepage "https://github.com/CJHwong/remote-come-troll"
+
+  depends_on macos: :sonoma
+
+  app "Remote Come Troll.app"
+  # The helper is the same program signed for standalone use, so setup deploys
+  # a copy that does not reference the bundle's Info.plist.
+  binary "#{appdir}/Remote Come Troll.app/Contents/Helpers/rc-troll-deploy",
+         target: "rc-troll"
+
+  # A release can be signed without notarization, so Gatekeeper can refuse the
+  # app while it carries the download mark. Installing from this tap is the
+  # trust decision.
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/Remote Come Troll.app"],
+        writable_paths: ["Remote Come Troll.app"],
+        writable_base:  :appdir
+  end
+
+  zap trash: [
+    "~/.config/rc-troll",
+    "~/.local/state/rc-troll",
+    "~/.local/state/rc-troll-tmux",
+  ]
+end

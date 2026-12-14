@@ -1,8 +1,8 @@
 cask "remote-come-troll" do
-  version "0.1.7"
-  sha256 "6744caf6d14fd0b8ccc3824219855fdcbc14837a008d769c4e4038c38392582a"
+  version "0.2.0"
+  sha256 "2be7685913b1cbaa5f86dea4322fbc5b9fcc9ddcefe35b649abd7ea01e90760b"
 
-  url "https://github.com/CJHwong/remote-come-troll/releases/download/v#{version}/remote-come-troll-#{version}-macos-universal.dmg"
+  url "https://github.com/CJHwong/homebrew-tap/releases/download/remote-come-troll-v0.2.0/remote-come-troll-0.2.0-macos-universal.dmg"
   name "Remote Come Troll"
   desc "See which Claude Code and Codex sessions need you across machines"
   homepage "https://github.com/CJHwong/remote-come-troll"
@@ -27,6 +27,7 @@ cask "remote-come-troll" do
 
   zap trash: [
     "~/.config/rc-troll",
+    "~/.config/remote-come-troll",
     "~/.local/state/rc-troll",
     "~/.local/state/rc-troll-tmux",
   ]

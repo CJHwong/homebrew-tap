@@ -2,7 +2,7 @@ cask "remote-come-troll" do
   version "0.2.0"
   sha256 "2be7685913b1cbaa5f86dea4322fbc5b9fcc9ddcefe35b649abd7ea01e90760b"
 
-  url "https://github.com/CJHwong/homebrew-tap/releases/download/remote-come-troll-v0.2.0/remote-come-troll-0.2.0-macos-universal.dmg"
+  url "https://github.com/CJHwong/homebrew-tap/releases/download/remote-come-troll-v#{version}/remote-come-troll-#{version}-macos-universal.dmg"
   name "Remote Come Troll"
   desc "See which Claude Code and Codex sessions need you across machines"
   homepage "https://github.com/CJHwong/remote-come-troll"

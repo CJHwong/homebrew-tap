@@ -7,23 +7,23 @@ class Revu < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/CJHwong/revu/releases/download/v0.11.0/revu-aarch64-apple-darwin.tar.gz"
-      sha256 "fe6fdd62704320b574d0075f8f4b07bb604c8106b7134d47c184ea26b240a728"
+      url "https://github.com/CJHwong/revu/releases/download/v0.12.0/revu-aarch64-apple-darwin.tar.gz"
+      sha256 "e54ab6669aa1220c3f28b95998490feef10b5d753b19dcd913a49744368cc10b"
     end
     on_intel do
-      url "https://github.com/CJHwong/revu/releases/download/v0.11.0/revu-x86_64-apple-darwin.tar.gz"
-      sha256 "27728d5c634eb59ee0b74cf2e341dbc5527fcf533588198b92bc4eb17de24c76"
+      url "https://github.com/CJHwong/revu/releases/download/v0.12.0/revu-x86_64-apple-darwin.tar.gz"
+      sha256 "546c245d4f01880e6eaba1055695a9ee1abc9cf74aabb1407e1e69c822e23889"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/CJHwong/revu/releases/download/v0.11.0/revu-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c31a517b68b881d7f6d54b25f80f4250740b8999e6f08f79e5d1f3189b8b5ba9"
+      url "https://github.com/CJHwong/revu/releases/download/v0.12.0/revu-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "90660a627113cd7d41230d639bf60172f63ffeed86d17e5f29e62ad092b475c5"
     end
     on_intel do
-      url "https://github.com/CJHwong/revu/releases/download/v0.11.0/revu-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "dab506eef7559532a6d315bb4a979fad658ca84c7cc90b6f4e98e1f2a8bfe9d9"
+      url "https://github.com/CJHwong/revu/releases/download/v0.12.0/revu-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "fb2998150041cd96292ede7a818fa87ac9d3430cb7ee997f3352721cfe63c7d8"
     end
   end
 

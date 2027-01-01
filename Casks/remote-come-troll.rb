@@ -1,6 +1,6 @@
 cask "remote-come-troll" do
-  version "0.21.0"
-  sha256 "cfc7ab97debb46c20c323f5cb7ab5b2e60e819ebdf4d286fb7334b9e61e753e0"
+  version "0.21.1"
+  sha256 "9fc0b5488d27e6e0fe4118311331497190ae540e7e3f16af7d6bbd7189148f02"
 
   url "https://github.com/CJHwong/homebrew-tap/releases/download/remote-come-troll-v#{version}/remote-come-troll-#{version}-macos-universal.dmg"
   name "Remote Come Troll"
